@@ -5,7 +5,8 @@
   "main": "src/app.js",
   "scripts": {
     "start": "node src/app.js",
-    "test": "jest"
+    "test:unit": "jest src/tests/unit",
+    "test:integration": "jest src/tests/integration --runInBand"
   },
   "dependencies": {
     "dotenv": "^16.0.0",
